@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>Nikan LAN Messenger</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="wrap">
+<header><div class="logo">N</div><div><h1>Nikan Messenger</h1><p>پیام‌رسان شبکه محلی</p></div><div class="status"><i id="dot"></i><span id="status">در حال اتصال</span></div></header>
+<section id="login" class="login">
+<div class="symbol">✉</div><h2>به شبکه محلی خوش آمدی</h2><p>برای ورود، نام این دستگاه را وارد کن.</p>
+<form id="loginForm"><input id="name" maxlength="24" placeholder="مثلاً Nikan PC" required><button>ورود به پیام‌رسان</button></form>
+<small>دستگاه‌ها باید به یک Wi-Fi یا شبکه کابلی مشترک وصل باشند.</small>
+</section>
+<section id="app" class="layout hidden">
+<aside><div class="side-title"><b>دستگاه‌ها</b><span id="count">0</span></div>
+<button id="all" class="device selected"><span class="avatar">◎</span><span><b>همه دستگاه‌ها</b><small>پیام عمومی</small></span></button>
+<div id="devices"></div><p class="tip">برای گفت‌وگوی خصوصی، یک دستگاه را انتخاب کن.</p></aside>
+<section class="chat"><div class="chat-head"><div><b id="chatTitle">همه دستگاه‌ها</b><small id="chatSub">پیام برای تمام کاربران شبکه</small></div><span>LOCAL LAN</span></div>
+<div id="messages" class="messages"><div class="empty"><strong>✉</strong><b>هنوز پیامی نیست</b><small>اولین پیام را بفرست.</small></div></div>
+<form id="sendForm" class="composer"><textarea id="message" rows="1" maxlength="2000" placeholder="پیامت را بنویس..." required></textarea><button aria-label="ارسال">➤</button></form>
+<div class="hint">پیام‌ها روی کامپیوتر میزبان ذخیره می‌شوند. اعلان ارسال نمی‌شود.</div></section></section>
+<footer>NIKAN LAN MESSENGER · نسخه 1.0 · بدون اینترنت</footer>
+</main><div id="toast" class="toast"></div><script src="/app.js"></script>
+</body></html>
