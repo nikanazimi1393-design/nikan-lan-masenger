@@ -1,0 +1,9 @@
+{
+  "name": "nikan-lan-messenger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline LAN browser messenger",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
